@@ -1,0 +1,6 @@
+A=float(input("saisir le nombre de bases A:"))
+T=float(input("saisir le nombre de bases T:"))
+C=float(input("saisir le nombre de bases C:"))
+G=float(input("saisir le nombre de bases G:"))
+M=(A*313)+(T*329)+(G*329)+(C*289)
+print("le resultat est:", M)
