@@ -1,0 +1,8 @@
+ch=input("entrer une chaine:")
+inverse=""
+for c in ch:
+    inverse=c+inverse
+if inverse==ch:
+     print("ch est un palindrome")
+else:
+     print("ch pas une palindrome")

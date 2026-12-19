@@ -1,0 +1,6 @@
+ch=input("entrer une chaine:")
+nv=" "
+for c in ch:
+   nv=nv+c.upper()
+print(nv)
+    

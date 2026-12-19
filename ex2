@@ -1,0 +1,6 @@
+x=int(input("entrer x:"))
+N=int(input("entrer n:"))
+resultat=1
+for i in range(N):
+    resultat=resultat*x
+print(resultat)

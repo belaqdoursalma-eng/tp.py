@@ -1,0 +1,5 @@
+ch=input("entrer une chaine:")
+inverse=" "
+for i in ch:
+    inverse= i+inverse 
+print(inverse)

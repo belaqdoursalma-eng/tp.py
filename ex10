@@ -1,0 +1,12 @@
+ch=input("entrer un nombre n:")
+f=1
+s=0
+for c in ch:
+    f=1
+    for i in range(1,int(c)+1):
+       f=f*i
+    s=s+f
+if s==int(ch):
+    print("nombre strong")
+else:
+    print("nombre faible")

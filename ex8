@@ -1,0 +1,7 @@
+ch=input("entrer une chaine:")
+caractere=input("entrer un caractere:")
+compteur=0
+for c in ch:
+    if caractere==c:
+        compteur=compteur+1
+print(compteur)
